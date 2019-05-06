@@ -15,9 +15,10 @@ Passed with no objection to unanimous consent
 # Decisions during meetings
 
 * 20190412: Use YAML rather than JSON for OpenAPI definitions
-* 20190426: Base on previous work
+* 20190426: Base on previous work ([#2](/opengeospatial/ogc_api_coverages/issues/2))
   * D004 Swath Coverages (from TB-14)
   * WCS Core 2.1: 17-089r1
   * Coverages Implementation Schema 1.1: 09-146r6
   * Web Query Service (WQS): 14-121
   * URL templates (RFC 6570) whenever possible
+* 20190503: Filtering / Subsetting ([#16](/opengeospatial/ogc_api_coverages/issues/16)): Support both methods (`bbox` and `subset`) in filtering on collection level but only use `subset` mechanism on coverage level
