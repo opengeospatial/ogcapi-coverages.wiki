@@ -1,5 +1,30 @@
 # Minutes of various meetings
 
+
+## Teleconference 20190508
+
+### Agenda
+
+* OGC API Coverages - https://github.com/opengeospatial/ogc_api_coverages
+* AOB
+
+### Attendees
+
+Chuck, Eugene, Jürgen, Peter, Stephan S.
+
+### Minutes
+
+* We only had a brief general discussion mainly about API Common and usage of IDs
+
+### Actions
+
+* Chuck: Check definition for IDs [#19](/opengeospatial/ogc_api_coverages/issues/19). Do we break OpenAPI when using IRIs as defined in RFC3987?
+* All: Review and contribute issues and requirements
+
+### Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/3be2fd09c29290918d99a4d174ac8fa465f0da07846a12a71f8e391d8bb55324)
+
 ## Teleconference 20190503
 
 ### Agenda
