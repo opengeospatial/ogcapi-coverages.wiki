@@ -1,6 +1,51 @@
 # Minutes of various meetings
 
 
+
+## Teleconference 20190522
+
+### Agenda
+
+* Hackathon objectives
+* OGC API Coverages - https://github.com/opengeospatial/ogc_api_coverages
+* AOB
+
+### Attendees
+
+Amy, Chris, Michael, Eugene, Paul, Peter, Stephan
+
+### Minutes
+
+* Chris informs that the Met-Office is going to be at the hackathon and will provide/bring multidimensional data and service
+* Known participants are
+  * Met-Office
+  * National Weather Service
+  * Ordnance survey
+  * OpenEO
+  * Sinergise
+  * Jacobs University/rasdaman
+  * EOX
+* There is space for a maximum of 70 participants and twice as much are on the waiting list
+* Chris raises the question how success is defined for the hackathon.
+  * Michael emphasized to define a mission like Chris Holmes did for WFS and STAC.
+  * Chris: Indication if WFS 3 is going the right direction. Build suite of APIs that are consistent. Met-Ocean hackathon in December in Washington based on WFS. Coverages are only for GeoSpatial experts.
+  * Stephan: This is a first hackathon in a series with focus on Common. Personal objective to make it way easier for client implementers.
+  * Chris: UK Gov OpenAPI initiative API guidance is that they all should be based on OpenAPI 3.0 - https://github.com/alphagov/open-standards/issues/31#issuecomment-493437352
+
+  * The groups common understanding of the main objectives is to get consensus that OpenAPI is the right way to go for the next generation of OGC standards and to factor out commonalities in OGC API Common which all groups agree to use.
+* Michael introduces his view on OGC Next Generation APIs. He will put the diagram on GitHub.
+* Peter suggests a break-out session to harmonize by looking at overlap, commonalities between building blocks, i.e., coverages, features, and common.
+
+### Actions
+
+* Stephan: Send mail to Gobe to ask about objectives and invite to next week's meeting
+* Michael: Put shown diagram on GitHub
+* All: Review and contribute issues and requirements
+
+### Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/96e0da4b636a0ffc6db059ceb75ebaa5d762898595197ef7e79a70d17a7f6e69)
+
 ## Teleconference 20190508
 
 ### Agenda
