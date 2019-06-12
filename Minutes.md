@@ -2,6 +2,86 @@
 
 
 
+
+
+## Teleconference 20190612
+
+### Agenda
+
+* OGC API Hackathon preparation (http://www.opengeospatial.org/projects/initiatives/oapihackathon19)
+* OGC API Coverages (https://github.com/opengeospatial/ogc_api_coverages) draft specification
+* AOB
+
+### Attendees
+
+Chuck, Eugene, James, Joan, Stephan
+
+### Minutes
+
+* Discussion about using SwaggerHub like for Map Tiles -> recommendation from API Common (cf. section 6)
+* Fabian from EOX has started for coverages at https://app.swaggerhub.com/apis/constantinius/ogc-api-coverages/1.0.0
+* Stephan informs that there are resources reserved on the Azure cloud provided by ordnance survey for the WCS SWG
+* Agreed to leave teleconference next week scheduled in case it is needed but likely it will be canceled as most of us will be traveling
+
+### Actions
+
+* Chuck: Build GitHub project following the example of API Common
+* Stephan: Add tags to GitHub issues (e.g. Hackathon) and organize in the project built by Chuck following the example of API Common
+* Stephan: Prepare slides about open points for discussion with API Common at the hackathon
+* All: Prepare and get ready for the hackathon next week
+
+### Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/4f462f866075cfac9a8e530beacb91f775e94ca889d9f69b93d19b743fc64438)
+
+
+## Teleconference 20190529
+
+### Agenda
+
+* OGC API Hackathon
+  * Objectives and how to define success
+  * Agenda linked at http://www.opengeospatial.org/projects/initiatives/oapihackathon19
+* OGC API Coverages (https://github.com/opengeospatial/ogc_api_coverages) draft specification
+* AOB
+
+### Attendees
+
+Amy, Chris, Chuck, Eugene, Gobe, Stephan
+
+### Minutes
+
+* How do we define success for the Hackathon?
+    The groups common understanding of the main objectives is to get consensus that OpenAPI is the right way to go for the next generation of OGC standards and to factor out commonalities in OGC API Common which all groups agree to use.
+* Gobe: Key points are
+  * OpenAPI
+  * in line with WFS 3
+  * make specs consistent
+  * Hackathon focus on testable and implementable
+* Chuck: Regarding scope, currently OpenAPI is the only definition language we're using but there might be others in future
+* Gobe: The agenda does not focus on Common, it has both splitting into teams (resource specific) as well as common
+  * boundary between common and resource specific
+  * what should be optional in common
+* Chuck: common defines mechanisms that can be used if needed but don't have to be used
+* Additionally the idea was brought forward to have a break-out session to harmonize by looking at overlaps and commonalities between building blocks, i.e., coverages, features, and common.
+  * The agenda is flexible and up to the SWG chairs to coordinate and organize ad-hoc sessions
+  * 2 times 10 people in board room; event space 50 people sitting at desks; social space/kitchen with probably 4 tables
+    * possible configurations
+      * 10, 10, 25, 25
+      * 10, 10, 50
+      * 20, 25, 25
+* Gobe: Please fill in form if you need space on provided infrastructure https://docs.google.com/forms/d/1HH_Lbnx797yGWWn5xBcCrVF0sWbcqbsn5fsYtYwGsO8
+
+### Actions
+
+* Stephan: Fill in form for resources on behalf of the WCS SWG
+* All: Review and contribute issues and requirements
+
+### Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/bc8466c676125897063ceebbf61515d5327cd5a452ccd758fe7aaa7f035a712e)
+
+
 ## Teleconference 20190522
 
 ### Agenda
