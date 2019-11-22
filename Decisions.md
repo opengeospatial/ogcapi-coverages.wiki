@@ -12,6 +12,12 @@ concisely write down the scope of the work done in this repository.
 Moved: Chuck Heazel, Seconded: Stephan Meißl
 Passed with no objection to unanimous consent
 
+* 20191120: It is proposed to the WCS.SWG to adopt the resource path `/collections/{collectionId}/coverage` and drop the plural version.
+  * Discussion: There is a proposal to have more concrete resource types like `rectifiedGridCoverage` in addition to `coverage` in the path.
+  * Moved: Joan Maso
+  * Second: Peter Baumann, Steve Olson
+  * NOTUC
+
 # Decisions during meetings
 
 * 20190412: Use YAML rather than JSON for OpenAPI definitions
