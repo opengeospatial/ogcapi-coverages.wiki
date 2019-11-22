@@ -224,3 +224,47 @@ Amy, Chuck, Eugene, Paul, Peter, Stephan
 ### Recording
 
 [GoToMeeting](https://transcripts.gotomeeting.com/#/s/545bb52f3e36903d49b1b90f4d16443e183dfbfe7d8e34ee0de56aaaf0b371ca)
+
+
+
+## OGC TC meeting in Banff on 20190909
+
+### Agenda
+
+* https://portal.opengeospatial.org/index.php?m=projects&a=view&project_id=82&tab=2&artifact_id=89959
+
+### Attendees
+
+see https://portal.opengeospatial.org/?m=projects&a=view&project_id=263&tab=7
+
+### Actions
+
+* All: Review and contribute issues and requirements
+
+### Recording
+
+[GoToMeeting](https://portal.opengeospatial.org/files/?artifact_id=89985)
+
+
+
+## OGC TC meeting in Toulouse on 20191120
+
+### Agenda
+
+* https://portal.opengeospatial.org/index.php?m=projects&a=view&project_id=82&tab=2&artifact_id=91255
+
+### Attendees
+
+see https://portal.opengeospatial.org/?m=projects&a=view&project_id=263&tab=7
+
+### Motion
+
+* see https://github.com/opengeospatial/ogc_api_coverages/wiki/Decisions
+
+### Actions
+
+* All: Review and contribute issues and requirements
+
+### Recording
+
+[GoToMeeting](https://portal.opengeospatial.org/files/?artifact_id=91341)
