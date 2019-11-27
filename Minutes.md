@@ -268,3 +268,35 @@ see https://portal.opengeospatial.org/?m=projects&a=view&project_id=263&tab=7
 ### Recording
 
 [GoToMeeting](https://portal.opengeospatial.org/files/?artifact_id=91341)
+
+
+
+## Teleconference 20191127
+
+### Agenda
+
+* ESIP - OGC Sprint preparation
+* AOB
+
+### Attendees
+
+Gobe, Jerome, Peter, Stephan
+
+### Minutes
+
+* Added issue to collect points for Common (https://github.com/opengeospatial/ogc_api_coverages/issues/30)
+* `http://acme.com/oapi/collections/{collectionid}/coverage` agreed to return general description including envelope instead of domainset, rangetype, native format, etc.
+* `http://acme.com/oapi/collections/{collectionid}/coverage/all` agreed to return whole coverage including domainset, etc. of course supporting additional parameters
+* `http://acme.com/oapi/coverage` agreed to be removed
+* Peter: Include link to Coverages DWG Wiki page. Discussion about removing link to https://www.w3.org/TR/sdw-bp/#coverages as proposed by Peter and objected by Stephan.
+* The plan for next week is to organize the remaining issues on the [GitHub project](https://github.com/opengeospatial/ogc_api_coverages/projects/1)
+
+### Actions
+
+* All: Review and comment on issues
+
+### Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/56ee2cbe96c21fe9037a316ede155f4d0293b8a0361a0caa606f5dd8d9bac2be)
+
+
