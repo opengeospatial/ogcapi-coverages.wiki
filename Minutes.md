@@ -300,3 +300,41 @@ Gobe, Jerome, Peter, Stephan
 [GoToMeeting](https://transcripts.gotomeeting.com/#/s/56ee2cbe96c21fe9037a316ede155f4d0293b8a0361a0caa606f5dd8d9bac2be)
 
 
+## Teleconference 20191204
+
+### Agenda
+
+* OGC API - Features Part 2 CRS - Chris Little
+* ESIP - OGC Sprint preparation
+* Issue triage https://github.com/opengeospatial/ogc_api_coverages/projects/1
+* AOB
+
+### Attendees
+
+Aleksandar, Chris, Chuck, Jerome, Richard, Stephan
+
+### Minutes
+
+* OGC API - Features Part 2 CRS - Chris Little
+    * Features core and common default always to CRS84, e.g., bbox
+    * 3 different use cases where the CRS is used
+        * filter/query
+        * output
+        * default
+    * In coverages distinguish between filtering and subsetting
+    * Chuck: `bbox` and `time` should be usable on `/coverage`. Hopefully it is sufficient as currently defined in common.
+    * Discussion about tiling and paging
+* ESIP - OGC Sprint preparation
+    * Three use cases
+    * Invited to bring forward use case
+
+### Actions
+
+* All: Please help triaging open issues
+
+### Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/e314225fa78d9a6885c9f65275f7d20a5d9e9eb5e8a20489956cc86fec9988d6)
+
+
+
