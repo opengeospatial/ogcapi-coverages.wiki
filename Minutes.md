@@ -338,3 +338,33 @@ Aleksandar, Chris, Chuck, Jerome, Richard, Stephan
 
 
 
+## Teleconference 20191211
+
+### Agenda
+
+* ESIP - OGC Sprint preparation
+* PR "README Incorporated"
+* Issue triage https://github.com/opengeospatial/ogc_api_coverages/projects/1
+* AOB
+
+### Attendees
+
+Chris, Chuck, Gobe, Jerome, Peter, Richard, Shane, Steve, Stephan
+
+### Minutes
+
+* Do we need coverageType along itemType on collection level?
+* /coverage shall be minimal but include envelope and rangeType but not the full domainSet. In general reuse what we hat in capabilities documents for a coverage.
+* Shall subsetting be part of core or a conformance class of its own?
+
+### Actions
+
+* All: Please help triaging open issues
+* Stephan: Update swagger hub definitions to provide schemas to Chuck (try to include examples), ask for help by Joan if needed
+
+### Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/3e1d32db59f3abcdd377a68447772210b8375387b256beba10a3a73b4d50e9b7)
+
+
+
