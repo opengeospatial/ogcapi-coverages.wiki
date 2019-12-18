@@ -368,3 +368,31 @@ Chris, Chuck, Gobe, Jerome, Peter, Richard, Shane, Steve, Stephan
 
 
 
+## Teleconference 20191218
+
+### Agenda
+
+* ESIP - OGC Sprint preparation
+* Pull requests review
+* Issue triage https://github.com/opengeospatial/ogc_api_coverages/projects/1
+* AOB
+
+### Attendees
+
+Chuck, Gobe, Jerome, Stephan
+
+### Minutes
+
+* Agreed on a final meeting ahead of the sprint on January 3rd 2020 at 8am EST 2pm CET
+
+### Actions
+
+* All: Please help triaging open issues
+
+### Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/74734228b5712845d92172351ffe9a782cde01a700d4290089300da98bcfeee0)
+
+
+
+
