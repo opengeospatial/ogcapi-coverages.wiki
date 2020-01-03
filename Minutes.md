@@ -393,6 +393,31 @@ Chuck, Gobe, Jerome, Stephan
 
 [GoToMeeting](https://transcripts.gotomeeting.com/#/s/74734228b5712845d92172351ffe9a782cde01a700d4290089300da98bcfeee0)
 
+## Teleconference 20200103
+
+### Agenda
+
+* Final ESIP - OGC Sprint preparation
+* AOB
+
+### Attendees
+
+Chuck, George, Gobe, Richard, Stephan
+
+### Minutes/Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/ebcd72636e59e3625a2ab77e92896b7abccd433f6825569c2ff597c3f7f590af  )
+
+### Actions
+
+* SM: Make sure Readme.md is in sync with spec. Add note that Readme.md is informative and spec is authoritative source.
+* SM: Write to Greg to adjust cronjob/script that generates and publishes HTML/PDF
+* SM: Add link to Sentinel dataset to sprint repository and send note to gitter channel; link to EDC / Sentinel Hub
+* GH: Check if OGC has/can have a SwaggerHub account
+* All: Please help triaging open issues
+
+
+
 
 
 
