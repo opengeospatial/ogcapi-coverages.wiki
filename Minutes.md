@@ -421,3 +421,31 @@ Chuck, George, Gobe, Richard, Stephan
 
 
 
+## Teleconference 20200115
+
+### Agenda
+
+* Work on current specification
+* AOB
+
+### Attendees
+
+Chuck, Jerome, Stephan
+
+### Minutes/Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/6c5d1aa53439528da59580d4611c7df049afe9782640069aaa3970f0e2ae4fd1)
+
+* OAPI Common is released for public RFC with a special mention of a couple of issues like https://github.com/opengeospatial/oapi_common/issues/86
+* OAPI Features - CRS extension is also soon released for public RFC Question: Should it go to common? Coverages would use it in its own conformance class.
+* Agreed to switch from local schemas to references to online CIS 1.1 but only if the asciidoc rendering doesn't break
+* Jerome pointed to https://github.com/OAI/OpenAPI-Specification/issues/256
+
+### Actions
+
+* SM: Write to Greg to adjust cronjob/script that generates and publishes HTML/PDF
+* GH: Check if OGC has/can have a SwaggerHub account
+
+
+
+
