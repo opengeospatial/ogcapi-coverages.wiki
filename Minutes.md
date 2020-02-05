@@ -446,6 +446,32 @@ Chuck, Jerome, Stephan
 * SM: Write to Greg to adjust cronjob/script that generates and publishes HTML/PDF
 * GH: Check if OGC has/can have a SwaggerHub account
 
+## Teleconference 20200205
+
+### Agenda
+
+* EDR Sprint
+* AOB
+
+### Attendees
+
+Chuck, Chris, Peter, Stephan
+
+### Minutes/Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/93e96926dc363704723146a57510671447e8efc5b4bcf99dccf5f0f30cde10b6)
+
+Chris: Explains objectives of EDR API. The SWG is currently working on a first draft version.
+Stephan: Clarifies the intention of the EDR API Sprint mail targeting the EDR Sprint end of March. The intention is not impose OAPI-Coverages on the EDR API nor to say that OAPI-Coverages is frozen, finalized or anything the like. The EDR Sprint participants should just be aware of the OAPI-Coverages and it is brought to their attention nor normative nor complete.
+
+### Actions
+
+* SM: Write conclusions as follow up to email thread
+
+
+
+
+
 
 
 
