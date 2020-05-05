@@ -2,7 +2,316 @@
 
 
 
+## Teleconference 20200415
 
+### Agenda
+
+* Issues with WCS 2.1 schemas
+    OGC staff discovered a number of issues with the WCS 2.1 schemas that were submitted by the WCS SWG
+    Please review https://portal.ogc.org/files/?artifact_id=92867&version=1 ahead of the teleconference
+* OAPI Coverages progress
+* AOB
+
+### Attendees
+
+Aleksandar, Gobe, Jerome, Peter, Tom, Stephan
+
+### Minutes/Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/85f90d250dda4ae5d03098f4e1a9364f9566fd66b81c4fcb851da223695de82b)
+
+Gobe presented 40 issues identified by Kevin (https://portal.ogc.org/files/?artifact_id=92989)
+
+Discussion about Changes:
+* Typos
+* Namespace
+  * Peter: Believe OGC-NA should mandate or assign namespaces.
+* Technical points
+  * To be discussed via GitHub as proposed by Gobe
+
+Motion to approve process proposed for resolving issues affecting the WCS 2.1 schemas
+
+The WCS SWG approves the process described below for resolving issues affecting the WCS 2.1 schemas.
+1. OGC staff create a private Github/Gitlab repo containing the schema files and examples.
+2. Changes are made to the schema files and examples in a separate Git branch
+3. Pull Request is created when a group of files have been edited
+4. Pull Request is reviewed by the SWG for up to one week
+   a. If there are no objections, the Pull Request is approved
+   b. If there are objections, a SWG telecon is called to discuss the objection
+We iterate step 2, 3 and 4 until all of the schema files and examples have been revised where necessary.
+Motion: Peter
+Second: Stephan
+Discussion: None
+Result: NOTUC
+
+### Actions
+
+* Gobe: Initiate GitHub/Gitlab repository
+
+
+## OGC TC meeting in Ottawa on 20200303
+
+### Agenda
+
+* Status update of ongoing OGC API – Coverages work
+* Proposed CoverageJSON work item
+* Liaison with ISO: Status and planning
+* AOB
+
+### Attendees
+
+see OGC portal
+
+### Minutes/Recording
+
+* [Coverages DWG](https://portal.ogc.org/files/?artifact_id=92328)
+* [WCS SWG](https://portal.ogc.org/files/?artifact_id=92262)
+
+### Actions
+
+* Action S. Meißl to organize May sprint
+* Action G. Percivall to explore July sprint options
+* Action M. Hedley to update GitHub CoverageJSON repository in OGC organization with latest draft
+* Action C. Little to draft work item description based on motion from Singapore TC
+* Action S. Meißl to talk to TC chair to harmonize WCS SWG, name, charter, and work items
+* Action P. Baumann to draft work item description for Abstract Topic 6 (= ISO 19123-1)
+* Action G. Percivall to raise issue with OAB to liaise with CRS SWG and others
+* Action M. Hedley to draft mail to inform CRS SWG, in particular R. Lott
+
+
+## Teleconference 20200205
+
+### Agenda
+
+* EDR Sprint
+* AOB
+
+### Attendees
+
+Chuck, Chris, Peter, Stephan
+
+### Minutes/Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/93e96926dc363704723146a57510671447e8efc5b4bcf99dccf5f0f30cde10b6)
+
+Chris: Explains objectives of EDR API. The SWG is currently working on a first draft version.
+Stephan: Clarifies the intention of the EDR API Sprint mail targeting the EDR Sprint end of March. The intention is not impose OAPI-Coverages on the EDR API nor to say that OAPI-Coverages is frozen, finalized or anything the like. The EDR Sprint participants should just be aware of the OAPI-Coverages and it is brought to their attention nor normative nor complete.
+
+### Actions
+
+* SM: Write conclusions as follow up to email thread
+
+
+## Teleconference 20200115
+
+### Agenda
+
+* Work on current specification
+* AOB
+
+### Attendees
+
+Chuck, Jerome, Stephan
+
+### Minutes/Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/6c5d1aa53439528da59580d4611c7df049afe9782640069aaa3970f0e2ae4fd1)
+
+* OAPI Common is released for public RFC with a special mention of a couple of issues like https://github.com/opengeospatial/oapi_common/issues/86
+* OAPI Features - CRS extension is also soon released for public RFC Question: Should it go to common? Coverages would use it in its own conformance class.
+* Agreed to switch from local schemas to references to online CIS 1.1 but only if the asciidoc rendering doesn't break
+* Jerome pointed to https://github.com/OAI/OpenAPI-Specification/issues/256
+
+### Actions
+
+* SM: Write to Greg to adjust cronjob/script that generates and publishes HTML/PDF
+* GH: Check if OGC has/can have a SwaggerHub account
+
+
+## Teleconference 20200103
+
+### Agenda
+
+* Final ESIP - OGC Sprint preparation
+* AOB
+
+### Attendees
+
+Chuck, George, Gobe, Richard, Stephan
+
+### Minutes/Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/ebcd72636e59e3625a2ab77e92896b7abccd433f6825569c2ff597c3f7f590af  )
+
+### Actions
+
+* SM: Make sure Readme.md is in sync with spec. Add note that Readme.md is informative and spec is authoritative source.
+* SM: Write to Greg to adjust cronjob/script that generates and publishes HTML/PDF
+* SM: Add link to Sentinel dataset to sprint repository and send note to gitter channel; link to EDC / Sentinel Hub
+* GH: Check if OGC has/can have a SwaggerHub account
+* All: Please help triaging open issues
+
+## Teleconference 20191218
+
+### Agenda
+
+* ESIP - OGC Sprint preparation
+* Pull requests review
+* Issue triage https://github.com/opengeospatial/ogc_api_coverages/projects/1
+* AOB
+
+### Attendees
+
+Chuck, Gobe, Jerome, Stephan
+
+### Minutes
+
+* Agreed on a final meeting ahead of the sprint on January 3rd 2020 at 8am EST 2pm CET
+
+### Actions
+
+* All: Please help triaging open issues
+
+### Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/74734228b5712845d92172351ffe9a782cde01a700d4290089300da98bcfeee0)
+
+
+## Teleconference 20191211
+
+### Agenda
+
+* ESIP - OGC Sprint preparation
+* PR "README Incorporated"
+* Issue triage https://github.com/opengeospatial/ogc_api_coverages/projects/1
+* AOB
+
+### Attendees
+
+Chris, Chuck, Gobe, Jerome, Peter, Richard, Shane, Steve, Stephan
+
+### Minutes
+
+* Do we need coverageType along itemType on collection level?
+* /coverage shall be minimal but include envelope and rangeType but not the full domainSet. In general reuse what we hat in capabilities documents for a coverage.
+* Shall subsetting be part of core or a conformance class of its own?
+
+### Actions
+
+* All: Please help triaging open issues
+* Stephan: Update swagger hub definitions to provide schemas to Chuck (try to include examples), ask for help by Joan if needed
+
+### Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/3e1d32db59f3abcdd377a68447772210b8375387b256beba10a3a73b4d50e9b7)
+
+
+## Teleconference 20191204
+
+### Agenda
+
+* OGC API - Features Part 2 CRS - Chris Little
+* ESIP - OGC Sprint preparation
+* Issue triage https://github.com/opengeospatial/ogc_api_coverages/projects/1
+* AOB
+
+### Attendees
+
+Aleksandar, Chris, Chuck, Jerome, Richard, Stephan
+
+### Minutes
+
+* OGC API - Features Part 2 CRS - Chris Little
+    * Features core and common default always to CRS84, e.g., bbox
+    * 3 different use cases where the CRS is used
+        * filter/query
+        * output
+        * default
+    * In coverages distinguish between filtering and subsetting
+    * Chuck: `bbox` and `time` should be usable on `/coverage`. Hopefully it is sufficient as currently defined in common.
+    * Discussion about tiling and paging
+* ESIP - OGC Sprint preparation
+    * Three use cases
+    * Invited to bring forward use case
+
+### Actions
+
+* All: Please help triaging open issues
+
+### Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/e314225fa78d9a6885c9f65275f7d20a5d9e9eb5e8a20489956cc86fec9988d6)
+
+
+## Teleconference 20191127
+
+### Agenda
+
+* ESIP - OGC Sprint preparation
+* AOB
+
+### Attendees
+
+Gobe, Jerome, Peter, Stephan
+
+### Minutes
+
+* Added issue to collect points for Common (https://github.com/opengeospatial/ogc_api_coverages/issues/30)
+* `http://acme.com/oapi/collections/{collectionid}/coverage` agreed to return general description including envelope instead of domainset, rangetype, native format, etc.
+* `http://acme.com/oapi/collections/{collectionid}/coverage/all` agreed to return whole coverage including domainset, etc. of course supporting additional parameters
+* `http://acme.com/oapi/coverage` agreed to be removed
+* Peter: Include link to Coverages DWG Wiki page. Discussion about removing link to https://www.w3.org/TR/sdw-bp/#coverages as proposed by Peter and objected by Stephan.
+* The plan for next week is to organize the remaining issues on the [GitHub project](https://github.com/opengeospatial/ogc_api_coverages/projects/1)
+
+### Actions
+
+* All: Review and comment on issues
+
+### Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/56ee2cbe96c21fe9037a316ede155f4d0293b8a0361a0caa606f5dd8d9bac2be)
+
+
+## OGC TC meeting in Toulouse on 20191120
+
+### Agenda
+
+* https://portal.opengeospatial.org/index.php?m=projects&a=view&project_id=82&tab=2&artifact_id=91255
+
+### Attendees
+
+see https://portal.opengeospatial.org/?m=projects&a=view&project_id=263&tab=7
+
+### Motion
+
+* see https://github.com/opengeospatial/ogc_api_coverages/wiki/Decisions
+
+### Actions
+
+* All: Review and contribute issues and requirements
+
+### Recording
+
+[GoToMeeting](https://portal.opengeospatial.org/files/?artifact_id=91341)
+
+
+## OGC TC meeting in Banff on 20190909
+
+### Agenda
+
+* https://portal.opengeospatial.org/index.php?m=projects&a=view&project_id=82&tab=2&artifact_id=89959
+
+### Attendees
+
+see https://portal.opengeospatial.org/?m=projects&a=view&project_id=263&tab=7
+
+### Actions
+
+* All: Review and contribute issues and requirements
+
+### Recording
+
+[GoToMeeting](https://portal.opengeospatial.org/files/?artifact_id=89985)
 
 ## Teleconference 20190612
 
@@ -224,254 +533,3 @@ Amy, Chuck, Eugene, Paul, Peter, Stephan
 ### Recording
 
 [GoToMeeting](https://transcripts.gotomeeting.com/#/s/545bb52f3e36903d49b1b90f4d16443e183dfbfe7d8e34ee0de56aaaf0b371ca)
-
-
-
-## OGC TC meeting in Banff on 20190909
-
-### Agenda
-
-* https://portal.opengeospatial.org/index.php?m=projects&a=view&project_id=82&tab=2&artifact_id=89959
-
-### Attendees
-
-see https://portal.opengeospatial.org/?m=projects&a=view&project_id=263&tab=7
-
-### Actions
-
-* All: Review and contribute issues and requirements
-
-### Recording
-
-[GoToMeeting](https://portal.opengeospatial.org/files/?artifact_id=89985)
-
-
-
-## OGC TC meeting in Toulouse on 20191120
-
-### Agenda
-
-* https://portal.opengeospatial.org/index.php?m=projects&a=view&project_id=82&tab=2&artifact_id=91255
-
-### Attendees
-
-see https://portal.opengeospatial.org/?m=projects&a=view&project_id=263&tab=7
-
-### Motion
-
-* see https://github.com/opengeospatial/ogc_api_coverages/wiki/Decisions
-
-### Actions
-
-* All: Review and contribute issues and requirements
-
-### Recording
-
-[GoToMeeting](https://portal.opengeospatial.org/files/?artifact_id=91341)
-
-
-
-## Teleconference 20191127
-
-### Agenda
-
-* ESIP - OGC Sprint preparation
-* AOB
-
-### Attendees
-
-Gobe, Jerome, Peter, Stephan
-
-### Minutes
-
-* Added issue to collect points for Common (https://github.com/opengeospatial/ogc_api_coverages/issues/30)
-* `http://acme.com/oapi/collections/{collectionid}/coverage` agreed to return general description including envelope instead of domainset, rangetype, native format, etc.
-* `http://acme.com/oapi/collections/{collectionid}/coverage/all` agreed to return whole coverage including domainset, etc. of course supporting additional parameters
-* `http://acme.com/oapi/coverage` agreed to be removed
-* Peter: Include link to Coverages DWG Wiki page. Discussion about removing link to https://www.w3.org/TR/sdw-bp/#coverages as proposed by Peter and objected by Stephan.
-* The plan for next week is to organize the remaining issues on the [GitHub project](https://github.com/opengeospatial/ogc_api_coverages/projects/1)
-
-### Actions
-
-* All: Review and comment on issues
-
-### Recording
-
-[GoToMeeting](https://transcripts.gotomeeting.com/#/s/56ee2cbe96c21fe9037a316ede155f4d0293b8a0361a0caa606f5dd8d9bac2be)
-
-
-## Teleconference 20191204
-
-### Agenda
-
-* OGC API - Features Part 2 CRS - Chris Little
-* ESIP - OGC Sprint preparation
-* Issue triage https://github.com/opengeospatial/ogc_api_coverages/projects/1
-* AOB
-
-### Attendees
-
-Aleksandar, Chris, Chuck, Jerome, Richard, Stephan
-
-### Minutes
-
-* OGC API - Features Part 2 CRS - Chris Little
-    * Features core and common default always to CRS84, e.g., bbox
-    * 3 different use cases where the CRS is used
-        * filter/query
-        * output
-        * default
-    * In coverages distinguish between filtering and subsetting
-    * Chuck: `bbox` and `time` should be usable on `/coverage`. Hopefully it is sufficient as currently defined in common.
-    * Discussion about tiling and paging
-* ESIP - OGC Sprint preparation
-    * Three use cases
-    * Invited to bring forward use case
-
-### Actions
-
-* All: Please help triaging open issues
-
-### Recording
-
-[GoToMeeting](https://transcripts.gotomeeting.com/#/s/e314225fa78d9a6885c9f65275f7d20a5d9e9eb5e8a20489956cc86fec9988d6)
-
-
-
-## Teleconference 20191211
-
-### Agenda
-
-* ESIP - OGC Sprint preparation
-* PR "README Incorporated"
-* Issue triage https://github.com/opengeospatial/ogc_api_coverages/projects/1
-* AOB
-
-### Attendees
-
-Chris, Chuck, Gobe, Jerome, Peter, Richard, Shane, Steve, Stephan
-
-### Minutes
-
-* Do we need coverageType along itemType on collection level?
-* /coverage shall be minimal but include envelope and rangeType but not the full domainSet. In general reuse what we hat in capabilities documents for a coverage.
-* Shall subsetting be part of core or a conformance class of its own?
-
-### Actions
-
-* All: Please help triaging open issues
-* Stephan: Update swagger hub definitions to provide schemas to Chuck (try to include examples), ask for help by Joan if needed
-
-### Recording
-
-[GoToMeeting](https://transcripts.gotomeeting.com/#/s/3e1d32db59f3abcdd377a68447772210b8375387b256beba10a3a73b4d50e9b7)
-
-
-
-## Teleconference 20191218
-
-### Agenda
-
-* ESIP - OGC Sprint preparation
-* Pull requests review
-* Issue triage https://github.com/opengeospatial/ogc_api_coverages/projects/1
-* AOB
-
-### Attendees
-
-Chuck, Gobe, Jerome, Stephan
-
-### Minutes
-
-* Agreed on a final meeting ahead of the sprint on January 3rd 2020 at 8am EST 2pm CET
-
-### Actions
-
-* All: Please help triaging open issues
-
-### Recording
-
-[GoToMeeting](https://transcripts.gotomeeting.com/#/s/74734228b5712845d92172351ffe9a782cde01a700d4290089300da98bcfeee0)
-
-## Teleconference 20200103
-
-### Agenda
-
-* Final ESIP - OGC Sprint preparation
-* AOB
-
-### Attendees
-
-Chuck, George, Gobe, Richard, Stephan
-
-### Minutes/Recording
-
-[GoToMeeting](https://transcripts.gotomeeting.com/#/s/ebcd72636e59e3625a2ab77e92896b7abccd433f6825569c2ff597c3f7f590af  )
-
-### Actions
-
-* SM: Make sure Readme.md is in sync with spec. Add note that Readme.md is informative and spec is authoritative source.
-* SM: Write to Greg to adjust cronjob/script that generates and publishes HTML/PDF
-* SM: Add link to Sentinel dataset to sprint repository and send note to gitter channel; link to EDC / Sentinel Hub
-* GH: Check if OGC has/can have a SwaggerHub account
-* All: Please help triaging open issues
-
-
-
-
-
-
-## Teleconference 20200115
-
-### Agenda
-
-* Work on current specification
-* AOB
-
-### Attendees
-
-Chuck, Jerome, Stephan
-
-### Minutes/Recording
-
-[GoToMeeting](https://transcripts.gotomeeting.com/#/s/6c5d1aa53439528da59580d4611c7df049afe9782640069aaa3970f0e2ae4fd1)
-
-* OAPI Common is released for public RFC with a special mention of a couple of issues like https://github.com/opengeospatial/oapi_common/issues/86
-* OAPI Features - CRS extension is also soon released for public RFC Question: Should it go to common? Coverages would use it in its own conformance class.
-* Agreed to switch from local schemas to references to online CIS 1.1 but only if the asciidoc rendering doesn't break
-* Jerome pointed to https://github.com/OAI/OpenAPI-Specification/issues/256
-
-### Actions
-
-* SM: Write to Greg to adjust cronjob/script that generates and publishes HTML/PDF
-* GH: Check if OGC has/can have a SwaggerHub account
-
-## Teleconference 20200205
-
-### Agenda
-
-* EDR Sprint
-* AOB
-
-### Attendees
-
-Chuck, Chris, Peter, Stephan
-
-### Minutes/Recording
-
-[GoToMeeting](https://transcripts.gotomeeting.com/#/s/93e96926dc363704723146a57510671447e8efc5b4bcf99dccf5f0f30cde10b6)
-
-Chris: Explains objectives of EDR API. The SWG is currently working on a first draft version.
-Stephan: Clarifies the intention of the EDR API Sprint mail targeting the EDR Sprint end of March. The intention is not impose OAPI-Coverages on the EDR API nor to say that OAPI-Coverages is frozen, finalized or anything the like. The EDR Sprint participants should just be aware of the OAPI-Coverages and it is brought to their attention nor normative nor complete.
-
-### Actions
-
-* SM: Write conclusions as follow up to email thread
-
-
-
-
-
-
-
-
