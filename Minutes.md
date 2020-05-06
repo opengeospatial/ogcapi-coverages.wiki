@@ -1,6 +1,43 @@
 # Minutes of various meetings
 
 
+## Teleconference 20200506
+
+### Agenda
+
+* WCS 2.1 schemas (see mail from Gobe with subject "[WCS.swg] WCS and CIS schemas changes ready for review" from May 1st)
+* OAPI Coverages planning
+   * OAPI Common (collections, etc.) - I hope somebody will be there to report from the common meetings.
+   * Status of planned sprints
+   * Next steps
+* Status Open Actions
+   * CoverageJSON work item draft - Chris
+   * Abstract Topic 6 (= ISO 19123-1) work item draft - Peter
+   * SWG info harmonization - Stephan
+   * Liaison with ISO: Raise issue with OAB to liaise with CRS SWG and others - George
+* AOB
+* Next meeting will be on May 13th 2020 at 10am EDT / 4pm CEST
+
+### Attendees
+
+Chris, Gobe, Jerome, Tom, Stephan
+
+### Minutes/Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/687b5f8090bb68dac16b0fcd891e4e08e40c250b84efa53d21e52b09d9c02ace)
+
+OAPI Common is now split in:
+* Part 1: Core
+* Part 2: Collections
+* Part 3: CRS
+
+EDR decided to steam ahead with their definition of Collections.
+
+### Actions
+
+* Gobe: Check about current planning of anticipated June sprint
+* All: Define next steps needed and planning to being able to recommend the OAPI Coverages draft for public RFC
+
 
 ## Teleconference 20200415
 
