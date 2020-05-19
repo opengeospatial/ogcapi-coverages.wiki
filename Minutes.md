@@ -1,6 +1,46 @@
 # Minutes of various meetings
 
 
+## Teleconference 20200513
+
+### Agenda
+
+* WCS 2.1 schemas (see mail from Gobe with subject "[WCS.swg] WCS and CIS schemas changes ready for review" from May 1st)
+* OAPI Coverages planning
+   * Status of planned sprints
+   * Identify and assign next steps
+* Status Open Actions
+   * CoverageJSON work item draft - Chris
+   * Abstract Topic 6 (= ISO 19123-1) work item draft - Peter
+   * SWG info harmonization - Stephan
+   * Liaison with ISO: Raise issue with OAB to liaise with CRS SWG and others - George
+* AOB
+* Next meeting on May 20th
+
+### Attendees
+
+Gobe, Jerome, Stephan
+
+### Minutes/Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/cfa57394395b43fd8f6774c417d233ee44ee2b5f1e2370aa39a07518b8718257)
+
+Gobe
+  * Possible OGC-ESIP Sprint is under discussion with ESIP.
+  * Consider applying at https://www.esipfed.org/lab/funding-opportunities/2020springrfp
+
+Steps
+  * Get document into a coherent state
+  * Identify issues and areas that need to be improved in document (https://github.com/opengeospatial/ogc_api_coverages/projects/1)
+  * Revise draft while maintaining consistency
+  * Iterate above points
+
+### Actions
+
+* Gobe: Check how OGC can help facilitate the ESIP sponsorship
+* All: Define next steps needed and planning to being able to recommend OAPI Coverages draft for public RFC
+
+
 ## Teleconference 20200506
 
 ### Agenda
