@@ -1,6 +1,44 @@
 # Minutes of various meetings
 
 
+
+## Teleconference 20200520
+
+### Agenda
+
+* WCS 2.1 schemas - 3 week review period closing on May 22 (see mail from Gobe with subject "[WCS.swg] WCS and CIS schemas changes ready for review" from May 1st)
+* OAPI Coverages planning
+   * Merge open pull requests
+   * Status of planned sprints
+   * Identify and assign next steps
+* Status Open Actions
+   * Check how OGC can help facilitate the ESIP sponsorship - Gobe
+   * CoverageJSON work item draft - Chris
+   * Abstract Topic 6 (= ISO 19123-1) work item draft - Peter
+   * SWG info harmonization - Stephan
+   * Liaison with ISO: Raise issue with OAB to liaise with CRS SWG and others - George
+* AOB
+* Next meeting on May 27th
+
+### Attendees
+
+Gobe, Jerome, Chuck, Tom, Chris, Aleksandar, Stephan
+
+### Minutes/Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/cf958046411922233de430d36d660d8ff4ca81e1112c7eb4dd6b520457541615)
+
+WCS 2.1 schemas: Send email vote asking for objection to unanimous consent. Proposed to reduce the voting period to 1 week given that there were 3 weeks of review period.
+
+Status of planned sprints
+* Gobe: ESIP sprint is not confirmed yet. Potential funding for participants? It is not in line with ESIP RfP. There is maybe a possibility in the frame of an OGC innovation event.
+* Tom: OSGeo Community Sprint is possibly happening in November. Worst case is March 2021.
+* Gobe: There will be an OGC sprint that Coverages could join before November.
+
+### Actions
+
+* Stephan: Initiate email vote for WCS 2.1 schemas
+
 ## Teleconference 20200513
 
 ### Agenda
