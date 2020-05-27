@@ -2,6 +2,37 @@
 
 
 
+## Teleconference 20200527
+
+### Agenda
+
+* WCS 2.1 schemas - e-mail vote until May 29 (see mail from Gobe with subject "[WCS.swg] WCS and CIS schemas changes ready for review" from May 1st)
+* OAPI Coverages planning
+   * Discuss proposal from Jerome to move /all directly under /{coverageid}
+   * Status of planned sprints
+   * Identify and assign next steps
+* Status Open Actions
+   * CoverageJSON work item draft - Chris
+   * Abstract Topic 6 (= ISO 19123-1) work item draft - Peter
+   * SWG info harmonization - Stephan
+   * Liaison with ISO: Raise issue with OAB to liaise with CRS SWG and others - George
+* AOB
+* Next meeting on June 3rd
+
+### Attendees
+
+Gobe, Jerome, Tom, Stephan
+
+### Minutes/Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/063e0eb77cca71db420043f8dbb1212ebe6546a57f0e8c07920f8a371d62cd9b)
+
+Jerome volunteered to work an a pull request to fully incorporate the discussed OAPI Common Part 2 Collections. See https://github.com/opengeospatial/ogc_api_coverages/issues/64 for details and discussion.
+
+### Actions
+
+* Jerome: Work on #64
+
 ## Teleconference 20200520
 
 ### Agenda
