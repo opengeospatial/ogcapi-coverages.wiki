@@ -2,6 +2,34 @@
 
 
 
+
+## Teleconference 20200603
+
+### Agenda
+
+* OAPI Coverages
+   * Determine implications of OGC API - Common - Part 2 (https://github.com/opengeospatial/ogc_api_coverages/issues/64)
+   * Collections Discussion (https://github.com/opengeospatial/oapi_common/issues/140)
+   * Draft OGC API - Coverages SWG Charter (https://github.com/opengeospatial/ogc_api_coverages/blob/master/charter/OGC-API-Coverages-SWG-Charter.adoc)
+   * Status of planned sprints
+   * Identify and assign next steps
+* WCS 2.1 schemas - finalization (see mail from Gobe with subject "[WCS.swg] WCS and CIS schemas changes ready for review" from May 1st)
+* Status Open Actions
+* AOB
+* Next meeting on June 10th in frame of the TC meeting
+
+### Attendees
+
+Chris, Chuck, Gobe (2nd half), Jerome, Peter V., Tom, Stephan
+
+### Minutes/Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/86a60ff0a6dcba878b89722b99aab501233773ae738e0c88f5417c9efd34d26e)
+
+### Actions
+
+None
+
 ## Teleconference 20200527
 
 ### Agenda
