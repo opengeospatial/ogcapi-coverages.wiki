@@ -3,6 +3,43 @@
 
 
 
+## Teleconference 20200610
+
+### Agenda
+
+* WCS 2.1 schemas - potential vote (see mail from Gobe with subject "[WCS.swg] WCS and CIS schemas changes ready for review" from May 1st)
+* OAPI Coverages
+  * Draft OGC API - Coverages SWG Charter (https://github.com/opengeospatial/ogc_api_coverages/blob/master/charter/OGC-API-Coverages-SWG-Charter.adoc)
+  * Determine implications of OGC API - Common - Part 2 (https://github.com/opengeospatial/ogc_api_coverages/issues/64)
+  * Collections Discussion (https://github.com/opengeospatial/oapi_common/issues/140)
+  * Status of planned sprints
+  * Identify and assign next steps
+* Status Open Actions
+* AOB
+* Next meeting on June 24th, 9am EDT / 3pm CEST
+
+### Attendees
+
+Asmund, Greg, Keith, Gobe, Chuck, George, Amy, Jerome, Tom, Dough, Peter (from 9am), Stephan
+
+### Minutes/Recording
+
+TODO [GoToMeeting]()
+
+Decision about WCS 2.1 schemas deferred by one week to give Peter and Pete who volunteered to review the changes enough time to review it.
+
+Charter:
+  Discussion about re-chartering or forming a new SWG
+    New SWG: Longer process (3 months) during which WCS SWG would continue to work on OAPICov
+    Re-charter: Need to take on old WCS & extensions work
+  A motion for re-chartering was made.
+
+Invitation to attend the OGC-NA session next Friday, 3am EDT.
+
+### Actions
+
+* SM: Send re-chartering motion to WCS SWG
+
 ## Teleconference 20200603
 
 ### Agenda
