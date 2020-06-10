@@ -28,3 +28,4 @@ Passed with no objection to unanimous consent
   * Web Query Service (WQS): 14-121
   * URL templates (RFC 6570) whenever possible
 * 20190503: Filtering / Subsetting ([#16](/opengeospatial/ogc_api_coverages/issues/16)): Support both methods (`bbox` and `subset`) in filtering on collection level but only use `subset` mechanism on coverage level
+* 20200610: As [discussed](https://github.com/opengeospatial/ogc_api_coverages/issues/64#issuecomment-638815161) it is decided to follow the precedence of OGC API - Features: Part 1 - Core to not make any particular format mandatory but only make a recommendation for CIS JSON, CIS RDF, GeoTIFF, netCDF, and CoverageJSON. Each format needs it's separate conformance class.
