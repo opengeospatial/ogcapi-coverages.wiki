@@ -29,3 +29,19 @@ Passed with no objection to unanimous consent
   * URL templates (RFC 6570) whenever possible
 * 20190503: Filtering / Subsetting ([#16](/opengeospatial/ogc_api_coverages/issues/16)): Support both methods (`bbox` and `subset`) in filtering on collection level but only use `subset` mechanism on coverage level
 * 20200610: As [discussed](https://github.com/opengeospatial/ogc_api_coverages/issues/64#issuecomment-638815161) it is decided to follow the precedence of OGC API - Features: Part 1 - Core to not make any particular format mandatory but only make a recommendation for CIS JSON, CIS RDF, GeoTIFF, netCDF, and CoverageJSON. Each format needs it's separate conformance class.
+* 20200610: [Path restructuring](https://github.com/opengeospatial/ogc_api_coverages/issues/64#issuecomment-638277791)
+  * Merge current "coverage offering" ({collectionID}/coverage) directly into {collectionID}, e.g. envelope property, and links and/or properties for the coverage description
+  * Get rid of {collectionID}/coverage/description (integrated in {collectionID})
+  * Get rid of {collectionID}/coverage/all (now returned by /coverage)
+  * Get rid of {collectionID}/coverage/rangetype (always a property in {collectionID}, following CIS JSON encoding)
+  * Make {collectionID}/coverage/domainset optional (Can either be a property in {collectionID}, or a link in the case of complex domainset, which may also support subsetting) -- NOTE: Either a property or a link is still required, and always encoded as CIS JSON, though in the case of a link it could additionally be provided in other formats.
+  * Make {collectionID}/coverage/rangeset optional (only present when format supports providing the rangeset without the description, i.e. a raw naked set of values)
+  * Make {collectionID}/coverage/metadata optional, linked from {collectionID}
+  * Result
+    * coverageid should be understood synonymous to collectionid
+    * `GET /collections/{coverageid}` - including description, rangeType, and domainSet (at least as link)
+    * `GET /collections/{coverageid}/coverage` - the whole coverage
+    * `GET /collections/{coverageid}/coverage/metadata` - optional
+    * `GET /collections/{coverageid}/coverage/rangeset` - optional
+    * `GET /collections/{coverageid}/coverage/domainset` - optional
+    * `GET /collections/{coverageid}/coverage/rangetype` - optional
