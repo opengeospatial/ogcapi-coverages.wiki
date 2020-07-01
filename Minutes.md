@@ -3,6 +3,34 @@
 
 
 
+## Teleconference 20200701
+
+### Agenda
+
+* Finalize draft Coverages SWG Charter (https://github.com/opengeospatial/ogc_api_coverages/blob/Charter/charter/OGC-Coverages-SWG-Charter.adoc)
+  * Vote on recommending the draft charter to the TC for a TC electronic vote
+* OAPI Coverages
+* Status Open Actions
+* AOB
+* Next meeting on July 8th, 9am EDT / 3pm CEST
+
+### Attendees
+
+Amy, Chuck, Jerome, Peter, Stephan
+
+### Minutes/Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/7f86c384d9f2e525399fcfcc4f2e89458c34dbc081ae991d6c1157d63c022bab)
+
+Motion: The WCS SWG recommends the draft charter (https://github.com/opengeospatial/ogc_api_coverages/blob/master/charter/OGC-Coverages-SWG-Charter.adoc) to the TC for a TC electronic vote
+Moved: Stephan
+Second: Peter
+Discussion: Pending final edits
+Result: Passed with NOTUC
+
+### Actions
+
+* SM: Inform OGC staff about draft charter motion and ask Greg where and how to release it
 
 ## Draft charter editing session 20200625
 
