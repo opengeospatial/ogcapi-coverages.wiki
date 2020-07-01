@@ -65,7 +65,7 @@ Asmund, Greg, Keith, Gobe, Chuck, George, Amy, Jerome, Tom, Dough, Peter (from 9
 
 ### Minutes/Recording
 
-TODO [GoToMeeting](https://portal.ogc.org/files/?artifact_id=93526)
+[GoToMeeting](https://portal.ogc.org/files/?artifact_id=93526)
 
 Decision about WCS 2.1 schemas deferred by one week to give Peter and Pete who volunteered to review the changes enough time to review it.
 
