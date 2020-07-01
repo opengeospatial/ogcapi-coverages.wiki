@@ -3,6 +3,47 @@
 
 
 
+
+## Draft charter editing session 20200625
+
+### Agenda
+
+* Joint editing of the draft charter
+
+### Attendees
+
+Chuck, Gobe, James, Peter, Stephan
+
+### Minutes/Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/4323a65bb42815bd616ed4bac265574ec0f72d2d2c1578205659a2c50bf5a98a)
+
+## Teleconference 20200624
+
+### Agenda
+
+* Finalize vote on WCS 2.1 schemas (see mail from Gobe with subject "[WCS.swg] WCS and CIS schemas changes ready for review" from May 1st)
+* OAPI Coverages
+  * Vote on way forward with draft OGC API - Coverages SWG Charter (https://github.com/opengeospatial/ogc_api_coverages/blob/master/charter/OGC-API-Coverages-SWG-Charter.adoc)
+  * Collections Discussion (https://github.com/opengeospatial/oapi_common/issues/140)
+  * Status of planned sprints
+  * Identify and assign next steps
+* Status Open Actions
+* AOB
+* Next meeting on July 1st, 9am EDT / 3pm CEST
+
+### Attendees
+
+Amy, Chris, Chuck, Gobe, Kevin, Pete, Peter, Tom, Stephan
+
+### Minutes/Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/98ff976233e461c1b47882a29f03ed44dfc2d52b841a1b8dbc46d3c11b28ab01)
+
+### Actions
+
+None
+
 ## Teleconference 20200610
 
 ### Agenda
@@ -24,7 +65,7 @@ Asmund, Greg, Keith, Gobe, Chuck, George, Amy, Jerome, Tom, Dough, Peter (from 9
 
 ### Minutes/Recording
 
-TODO [GoToMeeting]()
+TODO [GoToMeeting](https://portal.ogc.org/files/?artifact_id=93526)
 
 Decision about WCS 2.1 schemas deferred by one week to give Peter and Pete who volunteered to review the changes enough time to review it.
 
