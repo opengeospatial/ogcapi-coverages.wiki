@@ -2,6 +2,27 @@
 
 
 
+## Teleconference 20200708
+
+### Agenda
+
+* WCS 2.1 schemas (see mail from Gobe with subject "[WCS.swg] WCS and CIS schemas changes ready for review" from May 1st)
+* OAPI Coverages
+* Status Open Actions
+* AOB
+* Next meeting on July 15th, 9am EDT / 3pm CEST
+
+### Attendees
+
+Amy, Chris, Chuck, Gobe, Jerome, Peter, Stephan
+
+### Minutes/Recording
+
+[GoToMeeting](https://transcripts.gotomeeting.com/#/s/461025fdccf1525902ba9a557a4bdfd5c1e8ccebc24650abfe9b9702ef14908b)
+
+### Actions
+
+None
 
 ## Teleconference 20200701
 
