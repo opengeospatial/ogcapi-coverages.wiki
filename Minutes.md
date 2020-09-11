@@ -1,6 +1,6 @@
 # Minutes of various meetings
 
-
+It was pointed out to me that I have to change the access configuration to the GoToMeeting recordings to be more restrictive. Thus I'm discontinuing the minutes here and will instead upload the recordings to the OGC portal.
 
 ## Teleconference 20200708
 
