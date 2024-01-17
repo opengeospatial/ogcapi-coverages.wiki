@@ -17,12 +17,14 @@ To learn more about how the family of OGC API Standards work together to provide
 # Objectives
 
 - Address remaining [open issues](https://github.com/opengeospatial/ogcapi-coverages/projects/1) for OGC API - Coverages - Part 1
-- Perform Technology Integration Experiments between (Client](https://github.com/opengeospatial/ogcapi-coverages/blob/master/implementations.adoc#clients) and [Server implementations](https://github.com/opengeospatial/ogcapi-coverages/blob/master/implementations.adoc#services)
+- Perform Technology Integration Experiments between [Client](https://github.com/opengeospatial/ogcapi-coverages/blob/master/implementations.adoc#clients) and [Server implementations](https://github.com/opengeospatial/ogcapi-coverages/blob/master/implementations.adoc#services)
    - Server implementations are encouraged to support at minimum the [Core](https://docs.ogc.org/DRAFTS/19-087.html#rc-core), [Subsetting](https://docs.ogc.org/DRAFTS/19-087.html#rc-subsetting), [Scaling](https://docs.ogc.org/DRAFTS/19-087.html#rc-scaling) and [Field Selection](https://docs.ogc.org/DRAFTS/19-087.html#rc-fieldselection) requirement classes
 - Validate the latest Candidate Standard [draft document](https://docs.ogc.org/DRAFTS/19-087.html) against implementations
 - Experiment with the [CRS requirement class](https://docs.ogc.org/DRAFTS/19-087.html#rc-crs) in particular
 - Experiment with [Coverage Tiles](https://docs.ogc.org/DRAFTS/19-087.html#rc-coverage-tiles) and [Scenes](https://docs.ogc.org/DRAFTS/19-087.html#rc-scenes) requirement classes in particular
 - Experiment with [different encodings](https://docs.ogc.org/DRAFTS/19-087.html#encodings-section) (the candidate Standard defines conformance classes for some encodings, but implementations can support any other encoding)
+
+Share your own plans for the sprint in #179
 
 # Agenda
 
