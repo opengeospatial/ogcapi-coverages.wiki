@@ -24,7 +24,7 @@ To learn more about how the family of OGC API Standards work together to provide
 - Experiment with [Coverage Tiles](https://docs.ogc.org/DRAFTS/19-087.html#rc-coverage-tiles) and [Scenes](https://docs.ogc.org/DRAFTS/19-087.html#rc-scenes) requirement classes in particular
 - Experiment with [different encodings](https://docs.ogc.org/DRAFTS/19-087.html#encodings-section) (the candidate Standard defines conformance classes for some encodings, but implementations can support any other encoding)
 
-Share your own plans for the sprint in #179
+Please share your own plans for the sprint in [this issue](https://github.com/opengeospatial/ogcapi-coverages/issues/179).
 
 # Agenda
 
