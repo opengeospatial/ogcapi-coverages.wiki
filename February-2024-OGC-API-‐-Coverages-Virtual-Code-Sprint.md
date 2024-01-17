@@ -30,6 +30,7 @@ Please share your own plans for the sprint in [this issue](https://github.com/op
 NOTE: Additional discussion items on specific topics may be added during the sprint within the _Practical work_ sessions
 
 | Time (EDT) | Item |
+|--- | --- |
 | Tuesday, February 13th, 2024 | Day 1 |
 | 8:00 - 9:00 | Opening Session: Overview of the Standard and Objectives of the Sprint
 | 9:00 - 11:30 | Practical work
@@ -38,6 +39,7 @@ NOTE: Additional discussion items on specific topics may be added during the spr
 | 17:30 - 18:30 | Daily brief back
 
 | Time (EDT) | Item |
+|--- | --- |
 | Tuesday, February 14th, 2024 | Day 2 |
 | 8:00 - 9:00 | Daily stand up session
 | 9:00 - 11:30 | Practical work
@@ -46,6 +48,7 @@ NOTE: Additional discussion items on specific topics may be added during the spr
 | 17:30 - 18:30 | Daily brief back
 
 | Time (EDT) | Item |
+|--- | --- |
 | Tuesday, February 15th, 2024 | Day 3 |
 | 8:00 - 9:00 | Daily stand up session
 | 9:00 - 11:30 | Practical work
