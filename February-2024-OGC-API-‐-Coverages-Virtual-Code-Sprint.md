@@ -1,11 +1,27 @@
-Announcement Press Release
+
+# AnnouncementPress Release
 
 The Open Geospatial Consortium (OGC) invites developers to the 2024 OGC API – Coverages Virtual Code Sprint to be held February 13-15, 2024, on GoToMeeting and [Gitter](https://app.gitter.im/#/room/%23ogc-developer_Sprints:gitter.im). Registration for the code sprint is free and open to the public.
 
 The Sprint will focus on refining the OGC API – Coverages candidate Standard.
+
 The [OGC API – Coverages Standard](https://ogcapi.ogc.org/coverages/) supports the efficient retrieval by a client of  spatiotemporal data subset for a given time, area and resolution of interest through a Web API. Typically, this data returned in a gridded format such as netCDF, GeoTIFF, CoverageJSON and CIS JSON, although this also extends to other coverage data types such as point clouds, for example in LAS/LASZip format. Additionally, the candidate Standard includes support for Coverage tiles and listing and retrieving data and metadata for individual Scenes making up the coverage.
+
 Example types of coverages, sometimes called a GeoDataCube, include weather and climate datasets, Earth Observation time series, static environmental data such as digital elevation models, land cover classification and point clouds obtained from LiDAR capture or photogrammetry.
+
 In recent OGC activities, the development of a proposed  GeoDataCube API Standard leverages OGC API – Coverages as a Core foundation for data access.
+
 An OGC Sprint is a collaborative and inclusive event driven by innovative and rapid programming with minimal process and organization constraints to support the development of new applications and candidate standards.
+
 During the virtual code sprint, there will be an opportunity for joint discussion with all participants on the goals and objectives of the event, as well as the final briefing of findings and opinions of the participants. However, the majority of the time will be spent in collaboration between participants in active coding. The virtual code sprint will mainly run from 8:00 am to 6:30 pm US Eastern Time each day.
+
 To learn more about how the family of OGC API Standards work together to provide modular “building blocks for location” that address both simple and the most complex use-cases, visit registration page. The Sprint will take place on GoToMeeting and the [ogc-developer/Sprints Gitter room](https://app.gitter.im/#/room/%23ogc-developer_Sprints:gitter.im) from 8:00am to 6:30pm (US Eastern) each day from February 13-15, 2024.
+
+# Registration
+
+## Participants
+
+|===
+| Name | Organization | GitHub handle
+|      |              |
+|===
