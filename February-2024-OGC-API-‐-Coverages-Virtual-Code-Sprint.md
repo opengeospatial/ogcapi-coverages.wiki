@@ -32,7 +32,7 @@ NOTE: Additional discussion items on specific topics may be added during the spr
 | Time (EDT) | Item |
 |--- | --- |
 | **Tuesday, February 13th, 2024** | **Day 1** |
-| 8:00 - 9:00 | Opening Session: Overview of the Standard and Objectives of the Sprint
+| 8:00 - 9:00 | Opening Session: Overview of the candidate Standard and Objectives of the Sprint
 | 9:00 - 11:30 | Practical work
 | 13:00 - 13:30 | Catch-up Plenary
 | 13:30 - 17:30 | Practical work
