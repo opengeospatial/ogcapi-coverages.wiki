@@ -14,9 +14,21 @@ During the virtual code sprint, there will be an opportunity for joint discussio
 
 To learn more about how the family of OGC API Standards work together to provide modular "building blocks for location" that address both simple and the most complex use-cases, visit [registration page](https://www.ogcapi.org/). The Sprint will take place on GoToMeeting and the [ogc-developer/Sprints Gitter room](https://app.gitter.im/#/room/%23ogc-developer_Sprints:gitter.im) from 8:00am to 6:30pm (US Eastern) each day from February 13-15, 2024.
 
+# Objectives
+
+- Address remaining open issues on the Standard for OGC API - Coverages - Part 1
+- Perform Technology Integration Experiments between Client and Server implementations
+   - Server implementations are encouraged to support at minimum the [Core](https://docs.ogc.org/DRAFTS/19-087.html#rc-core), [Subsetting](https://docs.ogc.org/DRAFTS/19-087.html#rc-subsetting), [Scaling](https://docs.ogc.org/DRAFTS/19-087.html#rc-scaling) and [Field Selection](https://docs.ogc.org/DRAFTS/19-087.html#rc-fieldselection) requirement classes
+- Validate the latest Candidate Standard [draft document](https://docs.ogc.org/DRAFTS/19-087.html) against implementations
+- Experiment with the [CRS requirement class](https://docs.ogc.org/DRAFTS/19-087.html#rc-crs) in particular
+- Experiment with [Coverage Tiles](https://docs.ogc.org/DRAFTS/19-087.html#rc-coverage-tiles) and [Scenes](https://docs.ogc.org/DRAFTS/19-087.html#rc-scenes) requirement classes in particular
+- Experiment with [different encodings](https://docs.ogc.org/DRAFTS/19-087.html#encodings-section) (the candidate Standard defines conformance classes for some encodings, but implementations can support any other encoding)
+
+# Agenda
+
 # Registration
 
-## Participants
+Please add your name below if you plan to participate:
 
 | Name | Organization | GitHub handle |
 |---   | ---          | --- |
