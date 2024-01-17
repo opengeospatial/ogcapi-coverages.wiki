@@ -16,6 +16,8 @@ To learn more about how the family of OGC API Standards work together to provide
 
 # Objectives
 
+The overarching objective of the sprint is to get the draft ready for review by the OAB and a following public comment period.
+
 - Address remaining [open issues](https://github.com/opengeospatial/ogcapi-coverages/projects/1) for OGC API - Coverages - Part 1: Core
 - Perform Technology Integration Experiments between [Client](https://github.com/opengeospatial/ogcapi-coverages/blob/master/implementations.adoc#clients) and [Server implementations](https://github.com/opengeospatial/ogcapi-coverages/blob/master/implementations.adoc#services)
    - Server implementations are encouraged to support at minimum the [Core](https://docs.ogc.org/DRAFTS/19-087.html#rc-core), [Subsetting](https://docs.ogc.org/DRAFTS/19-087.html#rc-subsetting), [Scaling](https://docs.ogc.org/DRAFTS/19-087.html#rc-scaling) and [Field Selection](https://docs.ogc.org/DRAFTS/19-087.html#rc-fieldselection) requirement classes
