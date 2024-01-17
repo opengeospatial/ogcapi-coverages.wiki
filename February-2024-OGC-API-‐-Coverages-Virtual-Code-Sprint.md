@@ -1,5 +1,5 @@
 
-# AnnouncementPress Release
+# Announcement Press Release
 
 The Open Geospatial Consortium (OGC) invites developers to the 2024 OGC API – Coverages Virtual Code Sprint to be held February 13-15, 2024, on GoToMeeting and [Gitter](https://app.gitter.im/#/room/%23ogc-developer_Sprints:gitter.im). Registration for the code sprint is free and open to the public.
 
@@ -21,7 +21,7 @@ To learn more about how the family of OGC API Standards work together to provide
 
 ## Participants
 
-|===
-| Name | Organization | GitHub handle
-|      |              |
-|===
+| Name | Organization | GitHub handle |
+|---   | ---          | --- |
+|      |              |     |
+
