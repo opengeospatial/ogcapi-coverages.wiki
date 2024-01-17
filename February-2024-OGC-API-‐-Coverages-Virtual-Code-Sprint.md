@@ -23,5 +23,5 @@ To learn more about how the family of OGC API Standards work together to provide
 
 | Name | Organization | GitHub handle |
 |---   | ---          | --- |
-|      |              |     |
+|   Glenn  Laughlin | pelagis.io  |     |
 
