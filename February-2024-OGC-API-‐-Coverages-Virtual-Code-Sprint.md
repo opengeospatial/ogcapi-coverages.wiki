@@ -4,7 +4,7 @@ The Sprint will focus on refining the OGC API – Coverages candidate Standard.
 
 The [OGC API – Coverages Standard](https://ogcapi.ogc.org/coverages/) supports the efficient retrieval by a client of a spatiotemporal data subset for a given time, area and resolution of interest through a Web API. Typically, this data is returned in a gridded format such as netCDF, GeoTIFF, CoverageJSON or CIS JSON, although this also extends to other coverage data types such as point clouds, for example in LAS/LASZip format. Additionally, the candidate Standard includes support for coverage tiles and listing and retrieving data and metadata for individual scenes making up the coverage.
 
-Example types of coverages, sometimes called a GeoDataCube, include weather and climate datasets, Earth Observation time series, static environmental data such as digital elevation models, land cover classification and point clouds obtained from LiDAR capture or photogrammetry.
+Example types of a coverage, sometimes called a GeoDataCube, include weather and climate datasets, Earth Observation time series, static environmental data such as digital elevation models, land cover classification and point clouds obtained from LiDAR capture or photogrammetry.
 
 In recent OGC activities, the development of a proposed  GeoDataCube API Standard leverages OGC API – Coverages as a Core foundation for data access.
 
