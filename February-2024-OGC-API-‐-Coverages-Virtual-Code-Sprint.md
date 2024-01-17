@@ -33,5 +33,5 @@ Please add your name below if you plan to participate:
 | Name | Organization | GitHub handle |
 |---   | ---          | --- |
 |   Glenn Laughlin | pelagis.io  |     |
-|   Jerome St-Louis | [Ecere](http://ecere.ca) | @jerstlouis    |
+|   Jerome St-Louis | [Ecere](http://ecere.ca) | [@jerstlouis](https://github.com/jerstlouis)    |
 
