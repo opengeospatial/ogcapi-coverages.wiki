@@ -31,7 +31,7 @@ NOTE: Additional discussion items on specific topics may be added during the spr
 
 | Time (EDT) | Item |
 |--- | --- |
-| Tuesday, February 13th, 2024 | Day 1 |
+| **Tuesday, February 13th, 2024** | **Day 1** |
 | 8:00 - 9:00 | Opening Session: Overview of the Standard and Objectives of the Sprint
 | 9:00 - 11:30 | Practical work
 | 13:00 - 13:30 | Catch-up Plenary
@@ -40,7 +40,7 @@ NOTE: Additional discussion items on specific topics may be added during the spr
 
 | Time (EDT) | Item |
 |--- | --- |
-| Tuesday, February 14th, 2024 | Day 2 |
+| **Wednesday, February 14th, 2024** | **Day 2** |
 | 8:00 - 9:00 | Daily stand up session
 | 9:00 - 11:30 | Practical work
 | 13:00 - 13:30 | Catch-up Plenary
@@ -49,7 +49,7 @@ NOTE: Additional discussion items on specific topics may be added during the spr
 
 | Time (EDT) | Item |
 |--- | --- |
-| Tuesday, February 15th, 2024 | Day 3 |
+| **Thursday, February 15th, 2024** | **Day 3** |
 | 8:00 - 9:00 | Daily stand up session
 | 9:00 - 11:30 | Practical work
 | 13:00 - 13:30 | Catch-up Plenary
