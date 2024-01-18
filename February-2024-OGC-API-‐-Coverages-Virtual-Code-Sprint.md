@@ -1,4 +1,4 @@
-The Open Geospatial Consortium (OGC) invites developers to the 2024 OGC API – Coverages Virtual Code Sprint to be held February 13-15, 2024, on GoToMeeting and [Gitter](https://app.gitter.im/#/room/%23ogc-developer_Sprints:gitter.im). Registration for the code sprint is free and open to the public. Please add your name to [this wiki page](https://github.com/opengeospatial/ogcapi-coverages/wiki/February-2024-OGC-API-%E2%80%90-Coverages-Virtual-Code-Sprint#registration).
+The Open Geospatial Consortium (OGC) invites developers to the 2024 OGC API – Coverages Virtual Code Sprint to be held February 13-15, 2024, on GoToMeeting and [Discord](https://discord.gg/3uyaZZuXr3). Registration for the code sprint is free and open to the public. Please add your name to [this wiki page](https://github.com/opengeospatial/ogcapi-coverages/wiki/February-2024-OGC-API-%E2%80%90-Coverages-Virtual-Code-Sprint#registration).
 
 The Sprint will focus on refining the OGC API – Coverages candidate Standard.
 
@@ -67,3 +67,8 @@ Please add your name below if you plan to participate:
 |   Glenn Laughlin | pelagis.io  |     |
 |   Jerome St-Louis | [Ecere](http://ecere.ca) | [@jerstlouis](https://github.com/jerstlouis)    |
 
+Additional steps for Discord server registration (for chat discussions and additional break-out rooms):
+
+- Get an account on discord (if you do not already have one)
+- Join the [OGC events discord server](https://discord.gg/3uyaZZuXr3)
+- send @doublebyte a DM on discord, asking to be checked-in
