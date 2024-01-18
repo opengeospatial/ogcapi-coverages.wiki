@@ -71,4 +71,4 @@ Additional steps for Discord server registration (for chat discussions and addit
 
 - Get an account on discord (if you do not already have one)
 - Join the [OGC events Discord server](https://discord.gg/3uyaZZuXr3)
-- send @doublebyte a DM on discord, asking to be checked-in
+- Send @doublebyte a DM on discord, asking to be checked-in
