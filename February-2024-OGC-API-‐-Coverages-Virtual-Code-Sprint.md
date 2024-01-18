@@ -12,7 +12,7 @@ An OGC Sprint is a collaborative and inclusive event driven by innovative and ra
 
 During the virtual code sprint, there will be an opportunity for joint discussion with all participants on the goals and objectives of the event, as well as the final briefing of findings and opinions of the participants. However, the majority of the time will be spent in collaboration between participants in active coding. The virtual code sprint will mainly run from 8:00 am to 6:30 pm US Eastern Time each day.
 
-To learn more about how the family of OGC API Standards work together to provide modular "building blocks for location" that address both simple and the most complex use-cases, visit [ogcapi.org](https://www.ogcapi.org/). The Sprint will take place on GoToMeeting and the [ogc-developer/Sprints Gitter room](https://app.gitter.im/#/room/%23ogc-developer_Sprints:gitter.im) from 8:00am to 6:30pm (US Eastern) each day from February 13-15, 2024.
+To learn more about how the family of OGC API Standards work together to provide modular "building blocks for location" that address both simple and the most complex use-cases, visit [ogcapi.org](https://www.ogcapi.org/). The Sprint will take place on GoToMeeting and the [OGC events Discord server](https://discord.gg/3uyaZZuXr3) from 8:00am to 6:30pm (US Eastern) each day from February 13-15, 2024.
 
 # Objectives
 
@@ -70,5 +70,5 @@ Please add your name below if you plan to participate:
 Additional steps for Discord server registration (for chat discussions and additional break-out rooms):
 
 - Get an account on discord (if you do not already have one)
-- Join the [OGC events discord server](https://discord.gg/3uyaZZuXr3)
+- Join the [OGC events Discord server](https://discord.gg/3uyaZZuXr3)
 - send @doublebyte a DM on discord, asking to be checked-in
