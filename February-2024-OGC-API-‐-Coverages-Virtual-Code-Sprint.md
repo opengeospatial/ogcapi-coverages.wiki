@@ -69,6 +69,6 @@ Please add your name below if you plan to participate:
 
 Additional steps for Discord server registration (for chat discussions and additional break-out rooms):
 
-- Get an account on discord (if you do not already have one)
+- Get an account on discord (if you do not already have one) at https://discord.com
 - Join the [OGC events Discord server](https://discord.gg/3uyaZZuXr3)
 - Send @doublebyte a DM on discord, asking to be checked-in
