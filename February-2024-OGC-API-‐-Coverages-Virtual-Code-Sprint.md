@@ -67,6 +67,8 @@ Please add your name below if you plan to participate:
 |   Glenn Laughlin | pelagis.io  |     |
 |   Jerome St-Louis | [Ecere](http://ecere.ca) | [@jerstlouis](https://github.com/jerstlouis)    |
 |   Gobe Hobona | OGC  |  [@ghobona](https://github.com/ghobona)   |
+|   Patrick Dion | [Ecere](http://ecere.ca) | [@pcdion](https://github.com/pcdion)    |
+| Add yourself here | | |
 
 Additional steps for Discord server registration (for chat discussions and additional break-out rooms):
 
