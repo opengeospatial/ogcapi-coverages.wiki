@@ -64,12 +64,12 @@ Please add your name below if you plan to participate:
 
 | Name | Organization | GitHub handle |
 |---   | ---          | --- |
-|   Glenn Laughlin | pelagis.io  |     |
+|   Glenn Laughlin | [pelagis.io](https://pelagis.io/)  |     |
 |   Jerome St-Louis | [Ecere](http://ecere.ca) | [@jerstlouis](https://github.com/jerstlouis)    |
-|   Gobe Hobona | OGC  |  [@ghobona](https://github.com/ghobona)   |
+|   Gobe Hobona | [OGC](https://ogc.org/)  |  [@ghobona](https://github.com/ghobona)   |
 |   Patrick Dion | [Ecere](http://ecere.ca) | [@pcdion](https://github.com/pcdion)    |
-|   Joan Masó | CREAF | [@joanma747](https://github.com/joanma747) |
-|    Núria Julià | CREAF | [@NuriaJulia](https://github.com/NuriaJulia) |
+|   Joan Masó | [CREAF](https://www.creaf.cat/) | [@joanma747](https://github.com/joanma747) |
+|    Núria Julià | [CREAF](https://www.creaf.cat/) | [@NuriaJulia](https://github.com/NuriaJulia) |
 | Add yourself here | | |
 
 Additional steps for Discord server registration (for chat discussions and additional break-out rooms):
