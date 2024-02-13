@@ -71,6 +71,7 @@ Please add your name below if you plan to participate:
 |   Joan Masó | [CREAF](https://www.creaf.cat/) | [@joanma747](https://github.com/joanma747) |
 |    Núria Julià | [CREAF](https://www.creaf.cat/) | [@NuriaJulia](https://github.com/NuriaJulia) |
 |    Joana Simoes | [OGC](https://ogc.org/) | [@doublebyte1](https://github.com/doublebyte1) |
+| Patricia Perelló | CNIG ||
 | Add yourself here | | |
 
 Additional steps for Discord server registration (for chat discussions and additional break-out rooms):
