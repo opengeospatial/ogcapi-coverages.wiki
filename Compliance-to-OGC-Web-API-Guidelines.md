@@ -1,10 +1,5 @@
 ## OGC API - Coverages - Part 1: Core (1.0)
 
-To comply with [Policy Directive 50](https://ogc.org), the following should be completed.
-
-See an example in the [OGC API - Common - Part 1: Core Standard](https://ogc.org).
-
-
 | # | Principle | Discussion
 | -- | -- | --
 | **1** | **Don’t reinvent** | This standard re-uses structural building blocks shared across OGC APIs, building directly upon OGC API - Common - Part 2: Geospatial Data and its Collections and  Uniform Additional Dimensions requirements classes, as well as Part 3: Schemas. It is designed to be completely agnostic of the underlying backing store and data model, seamlessly accommodating various coverage formats like CoverageJSON, netCDF, LAS/LASzip, and CIS JSON without duplicating the core Web API foundations. |
